@@ -19,11 +19,11 @@ All the nodes are stored in float[] core and float[]n. core is responsible for d
 
 The remaining methods exist in order to manipulate and return the value of n or core.
 
-#### 2.2.1.3 marchingCubes.compute
+#### 2.2.1.3 marchingCubes.compute script
 
 marchingCubes.compute is the script that runs on the GPU. getVertices and getVerticesLerp are the two functions that are used in order to get the triangles required to make a mesh. In which the former leads to a more boxy mesh; while the latter uses a linear interpolation to create a rounder mesh.
 
-#### 2.2.1.4 marchingCubesTables.compute
+#### 2.2.1.4 marchingCubesTables.compute script
 
 marchingCubesTables.compute is a script used by marchingCubes.compute. The script contains array for the purpose of storing each permutation of a cubes, indexToVertice converter and other key arrays required in marchingCubes.compute.
 
