@@ -6,4 +6,4 @@
 ### 2.2.2 Multi Threaded CPU processing
 ### 2.2.1 GPU processing
 # 3. Uses
-## 2.1 (Ground Generation)[https://github.com/HasinZaman/generatorProject/wiki/Ground-Generation]
+## 2.1 [Ground Generation](https://github.com/HasinZaman/generatorProject/wiki/Ground-Generation)
