@@ -31,16 +31,16 @@ When pressed every chunk is generated and rendered.
 #### Reset Nodes
 When pressed ever chunk gameobject is removed from the game. In turn resetting the environment to a state before chunks were generated.
 
-### Randomize Nodes
+#### Randomize Nodes
 When pressed, the nodes in each chunk are updated
 
-### Save file Name
+#### Save file Name
 This is a text field used to save and load .world files. The field is used by the **Save ground** and **load ground**
 
-### Save Ground
+#### Save Ground
 When pressed the chunks that were generated are exported into a .world file. If a file with the same name exists, then that given file will be over written. Saving is also a very intensive process and for especially large worlds, it might take a couple seconds to save.
 
-### Load ground
+#### Load ground
 When pressed the a .world file is parsed and the data in the given file will be used to create chunks. If the given file does not exist, then nothing will occur.
 
 # 2.2 Chunk
