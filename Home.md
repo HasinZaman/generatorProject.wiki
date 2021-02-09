@@ -1,3 +1,6 @@
 Welcome to the generatorProject wiki!
 
-# [Marching cubes](https://github.com/HasinZaman/generatorProject/wiki/Marching-Cubes)
+# Features
+## 1. [Marching cubes](https://github.com/HasinZaman/generatorProject/wiki/Marching-Cubes)
+## 1. [Perlin Noise]
+## 1. [Vehicles]
