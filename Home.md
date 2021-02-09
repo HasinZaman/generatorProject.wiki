@@ -1,3 +1,3 @@
 Welcome to the generatorProject wiki!
 
-# [Marching cubes](Marching Cubes)
+# [Marching cubes](https://github.com/HasinZaman/generatorProject/wiki/Marching-Cubes)
