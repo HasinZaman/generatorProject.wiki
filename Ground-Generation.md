@@ -19,7 +19,7 @@ Lerp is a short hand for linear interpolation. By checking Lerp Cond to true, th
 Chunk Dimensions is the variable responsible for storing how chunks will be generated.
 
 #### Distance Per Node
-Distance per node is responsible for declaring the required distance between every [node(vertice)](https://github.com/HasinZaman/generatorProject/wiki/Marching-Cubes).
+Distance per node is responsible for declaring the required distance between every
 
 #### Total Nodes Per Chunk
 Total Nodes per Chunk is responsible for defining how the nodes in a given chunk is organized.
@@ -28,7 +28,7 @@ Total Nodes per Chunk is responsible for defining how the nodes in a given chunk
 #### GenerateChunks
 When pressed every chunk is generated and rendered.
 
-#### Reset Nodes
+#### Reset Chunks
 When pressed ever chunk gameobject is removed from the game. In turn resetting the environment to a state before chunks were generated.
 
 #### Randomize Nodes
